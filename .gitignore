@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# PDF解析缓存
+pdf_parse_cache/
+
+# ChromaDB数据
+edu_kb/
+edu_kb_local/
+
+# 模型文件
+my_models/
+model_cache/
+
+# 大文件
+*.pdf
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.temp
+
+# 环境变量
+.env
+
+# Docker
+.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Test files
+.pytest_cache/
+.tox/
+coverage/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb

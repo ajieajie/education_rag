@@ -1,0 +1,13 @@
+# Streamlit应用依赖
+streamlit==1.37.0
+
+# fast_edu_rag_with_cache.py依赖
+openai==1.35.14
+sentence-transformers==2.7.0
+chromadb==0.5.3
+pypdf==4.2.0
+python-dotenv==1.0.1
+
+# 其他依赖
+numpy==1.26.4
+pandas==2.2.2
